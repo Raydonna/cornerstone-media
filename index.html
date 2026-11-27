@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241044">
+<title>Join Cornerstone Media | PCU Chapel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="brand-lockup">
+   <img class="brand-logo" src="logo.png" alt="Original Precious Cornerstone University crest">
+   <div class="brand-name">Cornerstone<br>Media</div>
+   <span class="brand-divider" aria-hidden="true"></span>
+   <div class="department-name">PCU CHAPEL<br>MEDIA DEPARTMENT</div>
+  </div>
+  <div class="hero-copy">
+   <h1>Join<br>Cornerstone <span>Media</span></h1>
+   <p>Be part of a creative and purpose-driven team<br class="desktop-break"> using media to serve God and advance the<br class="desktop-break"> Chapel’s mission.</p>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <form class="form-card" id="applicationForm">
+  <div class="form-head"><h2>Membership Application Form</h2><p>Fill in your details below to apply to join Cornerstone Media.</p></div>
+  <div class="rule"></div>
+  <h3 class="section-title">Personal Information</h3>
+  <div class="grid">
+   <div class="field"><label for="fullName">Full Name <span class="required">*</span></label><input id="fullName" name="fullName" placeholder="Enter your full name" required></div>
+   <div class="field"><label for="matric">Matric Number <span class="required">*</span></label><input id="matric" name="matric" placeholder="e.g. 2023/649" required></div>
+   <div class="field"><label for="department">Department <span class="required">*</span></label><input id="department" name="department" placeholder="Enter your department" required></div>
+   <div class="field"><label for="level">Level <span class="required">*</span></label><select id="level" name="level" required><option value="">Select your level</option><option>100 Level</option><option>200 Level</option><option>300 Level</option><option>400 Level</option><option>500 Level</option></select></div>
+   <div class="field"><label for="phone">Phone Number (WhatsApp) <span class="required">*</span></label><input id="phone" name="phone" type="tel" placeholder="e.g. 08012345678" required></div>
+   <div class="field"><label for="email">Email Address <span class="required">*</span></label><input id="email" name="email" type="email" placeholder="Enter your email address" required></div>
+  </div>
+  <div class="rule"></div>
+  <h3 class="section-title">Unit Selection</h3>
+  <p class="hint" style="margin-top:-10px;margin-bottom:18px">Choose your preferred primary unit and a secondary unit. Select “No secondary unit” if you only wish to serve in one unit.</p>
+  <div class="grid">
+   <div class="field"><label for="primaryUnit">Primary Unit <span class="required">*</span></label><select id="primaryUnit" name="primaryUnit" required><option value="">Select your primary unit</option></select></div>
+   <div class="field"><label for="secondaryUnit">Secondary Unit</label><select id="secondaryUnit" name="secondaryUnit"><option value="">Select your secondary unit (optional)</option><option value="None">No secondary unit</option></select></div>
+  </div>
+  <div class="rule"></div>
+  <h3 class="section-title">Experience and Skills</h3>
+  <div class="grid">
+   <div class="field"><label for="experience">Do you have previous experience?</label><select id="experience" name="experience"><option value="">Select an answer</option><option>Yes</option><option>No</option><option>I am currently learning</option></select></div>
+   <div class="field"><label for="skillLevel">How would you describe your skill level?</label><select id="skillLevel" name="skillLevel"><option value="">Select your skill level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+   <div class="field" style="grid-column:1/-1"><label for="tools">Do you have access to any relevant equipment or tools? If yes, specify.</label><textarea id="tools" name="tools" placeholder="Tell us about any equipment, software or tools you can use"></textarea></div>
+  </div>
+  <div class="rule"></div>
+  <h3 class="section-title">Commitment and Motivation</h3>
+  <div class="field" style="margin-bottom:18px"><label for="motivation">Why would you love to join Cornerstone Media? <span class="required">*</span></label><textarea id="motivation" name="motivation" placeholder="Write a short statement" required></textarea></div>
+  <div class="field" style="margin-bottom:18px"><label for="contribution">What do you hope to contribute to the team?</label><textarea id="contribution" name="contribution" placeholder="Share what you hope to bring to the team"></textarea></div>
+  <div class="field"><label for="availability">Are you willing to commit your time to assigned duties, rehearsals, services and other media activities? <span class="required">*</span></label><select id="availability" name="availability" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+  <div class="note">By submitting this form, you confirm that the information provided is accurate and that you are willing to serve with commitment, discipline and teamwork.</div>
+  <label class="check"><input type="checkbox" id="declaration" required><span>I agree to the declaration above. <span class="required">*</span></span></label>
+  <div class="actions"><button type="submit" id="submitBtn">Submit Application</button><span class="status" id="status" role="status"></span></div>
+ </form>
+</main>
+<footer>Cornerstone Media · PCU Chapel</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
